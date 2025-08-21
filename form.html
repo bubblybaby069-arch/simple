@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Simple form</title>
+    <style>
+        fieldset {
+            background-color: rgb(183, 251, 253);
+            font-style: italic;
+            font-weight: bold;
+            font-size: large;
+            padding: 5%;
+
+        }
+
+        legend {
+            text-align: center;
+            font-size: 25px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            padding: 5;
+        }
+        body{
+            background-color: rgb(114, 207, 167);
+            font-weight: 400;
+        }
+        select{
+
+        }
+        
+        label{
+            font-weight: bold;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+        
+
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <form action=" ">
+        <fieldset>
+        
+
+
+            <legend><b>Personal Details</b></legend>
+            <i class="fa-solid fa-user"></i> <br>
+            
+
+            <label for="fname">First-name</label><br>
+            <input type="text" id="fname" name="fname"required><br>
+            <label for="lname">last-name</label><br>
+            <input type="text" id="lname" name="lname"><br>
+            <label>Pasword</label><br>
+            <input type="password"><br>
+            <!-- date of brth and time -->
+
+            <label>DOB</label><br>
+            <input type="datetime-local"><br>
+
+            <label>Month</label><br>
+            <input type="month"><br>
+
+            <label>Time</label><br>
+            <input type="time"><br>
+
+            <label>Day</label><br>
+            <input type="week"><br>
+
+
+
+
+              
+            <label for="email">Email </label><br>
+            <input type="text" id="email" name="email"><br>
+            <label for="phone">Enter Phone number</label><br>
+            <input type="tel" id="phone" placeholder="number" name="phone" pattern="[0-9]{10}" required><br>
+            <label for="gender"> Gender</label><br>
+            
+            <input type="radio" id="male" name="gender" value="male">
+            
+            <label for="male"style="font-weight: 200;">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female"style="font-weight: 200;">Female</label><br><br>
+            <!-- Check box you can click multiple option -->
+            <label for="hobbies">Hobbies</label><br>
+
+            <input type="checkbox" id="hobbies1" name="hobbies1" value="Sports">
+            <label for="hobbies1">Sports</label>
+            <input type="checkbox" id="hobbies1" name="hobbies2" value="Music">
+            <label for="hobbies2">Music</label>
+            <input type="checkbox" id="hobbies3" name="hobbies3" value="Reading">
+            <label for="hobbies3">Reading</label><br><br>
+            <!-- select tag -->
+             <label>Select your course</label><br>
+             <select multiple>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>BBA</option>
+                <option >BCOM</option>
+                <option>BA</option>
+                <option >BSC</option>
+                <option>MBA</option>
+                <option >MCOM</option>
+
+             </select><br><br>
+             <!-- datalist -->
+              <label>programming language</label><br>
+              <input list="prgmlng">
+              <datalist id="prgmlng">
+                <option value="C++">
+                <option value="java">
+                <option value="python">
+                <option value="php"></option>    
+              </datalist><br>
+              <label name="message">Message</label><br>
+              <textarea name="message" rows="5"cols="15"></textarea><br>
+            <input type="file" id="myfile" name="myfile"><br>
+
+            <input type="submit" onclick="alert('<<<!!!!!!!!!!!!!!!!!!!!!!>>>')"value="submit">
+            <!-- reset button -->
+            <input type="reset"onclick="alert('Resetted!!!!!')" value="Reset">
+            
+        </fieldset>
+
+      
+    </form>
+    
+</body>
